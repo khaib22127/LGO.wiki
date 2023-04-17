@@ -13,6 +13,6 @@
 ##  [User Stories](https://github.com/tenginro/interestme/wiki/User-Stories)
 * `Details on the app features`
 
-##  [Wireframes](https://github.com/tenginro/interestme/wiki/Redux-state-shape-&-Data-structure)
+##  [Wireframes](https://github.com/khaib22127/LGO/wiki/Wireframes)
 * `Pseudo code for the Redux store state`
 
