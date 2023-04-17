@@ -8,11 +8,11 @@
 * `Schema of the SQLite3 database.`
 
 ##  [MVP Features](https://github.com/khaib22127/LGO/wiki/MVP-Features)
-* `A list of features and backend routes of our app`
+* `MVP Feature List`
 
 ##  [User Stories](https://github.com/khaib22127/LGO/wiki/User-Stories)
 * `Details on the app features`
 
 ##  [Wireframes](https://github.com/khaib22127/LGO/wiki/Wireframes)
-* `Pseudo code for the Redux store state`
+* `Wireframes`
 
