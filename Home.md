@@ -10,7 +10,7 @@
 ##  [MVP Features](https://github.com/khaib22127/LGO/wiki/MVP-Features)
 * `A list of features and backend routes of our app`
 
-##  [User Stories](https://github.com/tenginro/interestme/wiki/User-Stories)
+##  [User Stories](https://github.com/khaib22127/LGO/wiki/User-Stories)
 * `Details on the app features`
 
 ##  [Wireframes](https://github.com/khaib22127/LGO/wiki/Wireframes)
