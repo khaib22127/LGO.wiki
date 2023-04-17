@@ -5,7 +5,7 @@
 ##  [User Stories](https://github.com/tenginro/interestme/wiki/User-Stories)
 * `Details on the app features`
 
-##  [Database Schema](https://github.com/tenginro/interestme/wiki/DB-Schema)
+##  [Database Schema](https://github.com/khaib22127/LGO/wiki/Database-Schema)
 * `Schema of the SQLite3 database.`
 
 ##  [MVP Features](https://github.com/tenginro/interestme/wiki/Feature-List-&-Backend-Routes)
