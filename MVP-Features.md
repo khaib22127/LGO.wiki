@@ -18,7 +18,7 @@ LGO abbreviate for "Let's Go Outside". A website that help users find or share a
 * All users can view the fishing spot
 
 ## 3. Review
-* Logged in users can post a review on the spot.
+* Logged in users can post a review spot that did not create.
 * All users can see the reviews but can not leave one unless they are logged in
 * Logged in users can edit and delete their own review.
 
@@ -32,7 +32,7 @@ LGO abbreviate for "Let's Go Outside". A website that help users find or share a
 * Have other outdoor activities section out into their own category where users can choose from (like hiking, biking, etc.)
 * Users can filter out which outdoor activities they would like to see
 
-## 6. User Profile/Save
+## 6. Save
 * Logged in user can save spots they like to their profile for future trips or to go again
 
 ## 7. Likes
