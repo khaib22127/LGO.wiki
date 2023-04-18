@@ -22,23 +22,24 @@ LGO abbreviate for "Let's Go Outside". A website that help users find or share a
 * All users can see the reviews but can not leave one unless they are logged in
 * Logged in users can edit and delete their own review.
 
-## 4. Search
-* All users can search a fishing spot by their name, state, or city
-* Users can click on the spot after search to see the spot details
 
 # Future Features
 
-## 5. Category
-* Have other outdoor activities section out into their own category where users can choose from (like hiking, biking, etc.)
-* Users can filter out which outdoor activities they would like to see
-
-## 6. Save
+## 4. Save
 * Logged in user can save spots they like to their profile for future trips or to go again
 
-## 7. Likes
+## 5. Likes
 * Logged in users can like and unlike reviews
 
 # Bonus Features
+
+## 6. Category
+* Have other outdoor activities section out into their own category where users can choose from (like hiking, biking, etc.)
+* Users can filter out which outdoor activities they would like to see
+
+## 7. Search
+* All users can search a fishing spot by their name, state, or city
+* Users can click on the spot after search to see the spot details
 
 ## 8. AWS Implementation
 * When submitting a review, a logged in user can upload images of their catch or any images
