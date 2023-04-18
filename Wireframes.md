@@ -18,9 +18,10 @@
 ![detail-page](https://github.com/khaib22127/LGO/blob/main/Assets/detail-page.png)
 
 ## Create Spot
-
+![create-spot](https://github.com/khaib22127/LGO/blob/main/Assets/create-spot.png)
 ## Edit Spot
-
+![edit-spot](https://github.com/khaib22127/LGO/blob/main/Assets/edit-spot.png)
 ## Create Review
-
+![create-review](https://github.com/khaib22127/LGO/blob/main/Assets/create-review.png)
 ## Edit Review
+![edit-review](https://github.com/khaib22127/LGO/blob/main/Assets/edit%20review.png)
