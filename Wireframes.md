@@ -16,3 +16,11 @@
 
 ## Detail Page
 ![detail-page](https://github.com/khaib22127/LGO/blob/main/Assets/detail-page.png)
+
+## Create Spot
+
+## Edit Spot
+
+## Create Review
+
+## Edit Review
