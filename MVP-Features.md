@@ -30,9 +30,10 @@ LGO abbreviate for "Let's Go Outside". A website that help users find or share a
 
 ## 5. Category
 * Have other outdoor activities section out into their own category where users can choose from (like hiking, biking, etc.)
+* Users can filter out which outdoor activities they would like to see
 
 ## 6. User Profile/Save
-* Logged in user can save a spot they like to their profile for future trips or to go again
+* Logged in user can save spots they like to their profile for future trips or to go again
 
 ## 7. Likes
 * Logged in users can like and unlike reviews
